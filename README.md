@@ -18,4 +18,4 @@ Vox runs speech recognition entirely on your Mac using neural engines. Audio nev
 - **Private** — fully on-device, no cloud, no data collection
 - **SmartSpeech** — optional AI post-processing for formatting and homophones
 
-More info: [hyperloyal.com/vox](https://hyperloyal.com/vox)
+More info: [hyperloyal.com](https://hyperloyal.com)
