@@ -9,7 +9,14 @@ cask "vox" do
 
   depends_on macos: ">= :sonoma"
 
+  livecheck do
+    url :url
+    regex(/Vox[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
+  end
+
   app "Vox.app"
+
+  uninstall quit: "com.hyperloyal.vox"
 
   zap trash: [
     "~/Library/Caches/com.hyperloyal.vox",
