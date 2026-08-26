@@ -1,17 +1,18 @@
 cask "vox" do
-  version "1.2.0"
-  sha256 "PLACEHOLDER_UNTIL_FIRST_RELEASE"
+  version "1.3.1"
+  sha256 "a2191e65a3fbaa05c05b1f4196fecd7faf18b5be09b48fdcf43518404eaf9c1b"
 
-  url "https://gitlab.com/hyperloyal/boomerang/_vox_apps/-/releases/v#{version}/downloads/Vox-#{version}.dmg"
+  url "https://hyperloyal.com/vox/Vox-#{version}.dmg"
   name "Vox"
   desc "Voice-to-text for macOS — on-device, private, instant"
-  homepage "https://hyperloyal.com/vox"
+  homepage "https://vox.hyperloyal.com"
 
+  auto_updates true
   depends_on macos: ">= :sonoma"
 
   livecheck do
-    url :url
-    regex(/Vox[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
+    url "https://hyperloyal.com/vox/appcast.xml"
+    strategy :sparkle, &:short_version
   end
 
   app "Vox.app"
