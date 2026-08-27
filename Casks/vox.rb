@@ -20,6 +20,7 @@ cask "vox" do
   uninstall quit: "com.hyperloyal.vox"
 
   zap trash: [
+    "~/Library/Application Support/FluidAudio",
     "~/Library/Caches/com.hyperloyal.vox",
     "~/Library/Logs/Vox",
     "~/Library/Preferences/com.hyperloyal.vox.plist",
