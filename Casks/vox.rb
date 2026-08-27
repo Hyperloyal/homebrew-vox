@@ -1,6 +1,6 @@
 cask "vox" do
-  version "1.3.1"
-  sha256 "a2191e65a3fbaa05c05b1f4196fecd7faf18b5be09b48fdcf43518404eaf9c1b"
+  version "1.4.0"
+  sha256 "d58c3905852be2f5f84c9b3160e931b889a9215debd97fd718219c9ba70497d4"
 
   url "https://hyperloyal.com/vox/Vox-#{version}.dmg"
   name "Vox"
